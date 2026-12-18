@@ -44,8 +44,13 @@
 ### 📊 GitHub
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=OmarAbdElAziz2&show_icons=true&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=FF5A1F&text_color=C9D1D9" alt="Omar's GitHub stats" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=OmarAbdElAziz2&layout=compact&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9" alt="Top languages" width="40%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=OmarAbdElAziz2&show_icons=true&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=FF5A1F&text_color=C9D1D9" alt="Omar's GitHub stats" width="60%" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Repositories-40-7C5CFF?style=flat-square&labelColor=0D1117" alt="Repositories" />
+  <img src="https://img.shields.io/badge/Focus-React_%C2%B7_Next.js_%C2%B7_Node-FF5A1F?style=flat-square&labelColor=0D1117" alt="Focus" />
+  <img src="https://img.shields.io/badge/Based_in-Egypt-A78BFA?style=flat-square&labelColor=0D1117" alt="Based in Egypt" />
 </p>
 
 ### 🧩 About
