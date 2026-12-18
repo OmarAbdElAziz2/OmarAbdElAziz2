@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Omar Abdelaziz, front-end React and back-end Node/Next.js developer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B0B12"/>
+      <stop offset="1" stop-color="#150F24"/>
+    </linearGradient>
+    <linearGradient id="violet" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7C5CFF"/>
+      <stop offset="1" stop-color="#C4B5FD"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#7C5CFF" stroke-opacity="0.09" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="320" fill="url(#bg)"/>
+  <rect width="1200" height="320" fill="url(#grid)"/>
+  <circle cx="1010" cy="64" r="140" fill="#7C5CFF" fill-opacity="0.18"/>
+  <circle cx="1130" cy="258" r="96" fill="#FF5A1F" fill-opacity="0.13"/>
+  <rect x="80" y="58" width="8" height="8" rx="2" fill="#FF5A1F"/>
+  <text x="100" y="66" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" letter-spacing="4" fill="#A78BFA">FULL-STACK DEVELOPER</text>
+  <text x="78" y="150" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="62" font-weight="800" fill="#F5F5F7">Omar Abdelaziz</text>
+  <text x="80" y="200" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="25" font-weight="500" fill="#C9C5E4">React · Node and Next.js · WordPress · VPS</text>
+  <rect x="80" y="226" width="190" height="6" rx="3" fill="url(#violet)"/>
+  <text x="80" y="276" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#8B8B9E">100+ freelance websites delivered · Egypt</text>
+</svg>
